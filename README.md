@@ -1,5 +1,7 @@
 # Boken.AspNetCore.Hosting
 
+![Build](https://github.com/mr-serrano/Boken.AspNetCore.Hosting/actions/workflows/build.yml/badge.svg)
+
 Deployment and hosting utilities for ASP.NET Core MVC applications.
 
 Built from real-world ASP.NET Core MVC deployment scenarios involving PathBase-aware hosting, reverse proxies and subfolder deployments.
