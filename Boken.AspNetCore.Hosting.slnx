@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/Boken.AspNetCore.Hosting.SampleMvc/Boken.AspNetCore.Hosting.SampleMvc.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Boken.AspNetCore.Hosting/Boken.AspNetCore.Hosting.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Boken.AspNetCore.Hosting.Tests/Boken.AspNetCore.Hosting.Tests.csproj" />
+  </Folder>
+</Solution>

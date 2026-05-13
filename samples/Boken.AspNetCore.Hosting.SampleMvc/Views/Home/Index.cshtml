@@ -1,0 +1,71 @@
+﻿@{
+    ViewData["Title"] = "Sample";
+}
+
+<section class="sample-hero">
+    <span class="sample-kicker">PathBase-aware MVC sample</span>
+
+    <h1 class="sample-title">
+        Hosting utilities for real ASP.NET Core deployments.
+    </h1>
+
+    <p class="sample-lead">
+        This sample shows how Boken.AspNetCore.Hosting keeps URLs, static assets
+        and absolute links consistent when an MVC application is deployed under
+        a sub-path.
+    </p>
+</section>
+
+<div class="row g-4">
+    <div class="col-lg-6">
+        <article class="sample-card">
+            <div class="sample-card-header">
+                Configuration
+            </div>
+
+            <div class="sample-card-body">
+                <dl class="sample-definition-list">
+                    <dt>Configured PathBase</dt>
+                    <dd><code class="sample-code">@ViewBag.PathBase</code></dd>
+
+                    <dt>Configured PublicBaseUrl</dt>
+                    <dd><code class="sample-code">@ViewBag.PublicBaseUrl</code></dd>
+
+                    <dt>Absolute CSS URL</dt>
+                    <dd><code class="sample-code">@ViewBag.AbsoluteCssUrl</code></dd>
+                </dl>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-lg-6">
+        <article class="sample-card">
+            <div class="sample-card-header">
+                Current request
+            </div>
+
+            <div class="sample-card-body">
+                <dl class="sample-definition-list">
+                    <dt>Request.PathBase</dt>
+                    <dd><code class="sample-code">@ViewBag.RequestPathBase</code></dd>
+
+                    <dt>Request.Path</dt>
+                    <dd><code class="sample-code">@ViewBag.RequestPath</code></dd>
+
+                    <dt>Url.Content("~/css/site.css")</dt>
+                    <dd><code class="sample-code">@Url.Content("~/css/site.css")</code></dd>
+                </dl>
+            </div>
+        </article>
+    </div>
+</div>
+
+<div class="sample-actions">
+    <a class="btn btn-primary sample-btn-primary" href="@Url.Content("~/home/privacy")">
+        Test internal link
+    </a>
+
+    <a class="btn btn-outline-secondary" href="@Url.Content("~/css/site.css")">
+        Test static asset URL
+    </a>
+</div>
